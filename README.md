@@ -12,6 +12,4 @@ Por fim, vale citar que, em cada um dos arquivos de códigos para simulação e 
 
 Agradeço à FAPESP e a minha orientadora pelo projeto, e ao leitor pela atenção. 
 
-Elói Beijamim da Silva
-
-Discente UFSCar
+Elói Beijamin da Silva, discente na UFSCar.
