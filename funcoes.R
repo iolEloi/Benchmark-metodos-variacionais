@@ -40,9 +40,33 @@ vetorizar_Z  = function(Z_rot){
 #
 
 ### FUNÇÕES PARA SIMULAÇÃO
-# Simulações de desbalanceamento
-simular_desb_freq = function(npc, K, rep) {
+# Simulações de aumento da NMI conforme aumento da identificabilidade das comunidades sob diferentes casos de balanceamento:
+simular_freq_bal = function(npc, K, rep) {
   Z_ver = construir_Z(npc, K)
-  
 
+  nmi.medios = c()
+  b = 0.5
+  
+  set.seed(412)
+  
+  while(b < 1) {
+    nmi.vec <- vector()
+    for(i in 1:r){
+      #gerar a matriz
+      a <- 0.5
+      P <- rbind(c(a,b,b),c(b,a,b),c(b,b,a))
+      M <-1*(matrix(runif(n*n),n,n)<Z%*%P%*%t(Z)) ## adjacency matrix
+      M[lower.tri(M)]<-t(M)[lower.tri(M)]
+      # estimation
+      my_model <- BM_bernoulli("SBM_sym",M )
+      my_model$estimate()
+      tau <- my_model$memberships[[k]]$Z
+  
+      Z_hat <- transform_Z(tau)
+      nmi.vec[i] <- NMI(Z_hat,Z_ver)
+    }
+    nmi.medios = append(nmi.medios, mean(nmi.vec))
+    b = b + 0.01
+  }
 }
+
