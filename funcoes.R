@@ -41,7 +41,7 @@ vetorizar_Z  = function(Z_rot){
 
 ### FUNÇÕES PARA SIMULAÇÃO
 # Simulações de desbalanceamento
-simular_casos_desb = function(npc, K, rep) {
+simular_desb_freq = function(npc, K, rep) {
   Z_ver = construir_Z(npc, K)
   
 
