@@ -1,4 +1,4 @@
-## Aplicação de Métodos Variacionais em Detecção de Comunidades
+## Aplicação de Métodos Variacionais em Detecção de Comunidades (WIP)
 
 Este foi um projeto de Iniciação Científica desenvolvido com o apoio da Fundação de Apoio à Pesquisa do Estado de São Paulo - FAPESP, com a orientação da Professora Doutora Andressa Cerqueira, na Universidade Federal de São Carlos.
 
