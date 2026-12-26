@@ -6,6 +6,7 @@ Neste repositório, são encontrados códigos para simulações e aplicações r
 
 O projeto foi desenvolvido em linguagem R. O arquivo _funcoes.R_ traz a estruturação de quaisquer funções construídas fora de um pacote que precisem ser utilizadas, e os demais arquivos de código trazem os códigos para o desenvolvimento de cada parte no estudo - em _simulacoes.R_, encontra-se o código usado para obter as NMI's médias das redes simuladas para medir performance e comparar entre modelos (frequentista e bayesiano); em _aplicacoes.R_, encontram-se as aplicações à rede UKFaculty, do pacote _igraph_, que traz relações de amizade entre docentes e técnicos administrativos em uma universidade no Reino Unido, em uma versão não direcionada e sem pesos.
 
+<br>
 
 ### OBS:
 Para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar:
