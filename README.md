@@ -27,6 +27,6 @@ Por fim, vale citar que, em cada um dos arquivos de códigos para simulação e 
 
 
 
-Agradeço à FAPESP e à minha orientadora pelo projeto, e ao leitor pela atenção. 
+Agradeço à FAPESP e à minha orientadora pelo projeto, bem como ao leitor, pela atenção. 
 
 Elói Beijamin da Silva, discente na UFSCar.
