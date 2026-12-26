@@ -10,6 +10,10 @@ O leitor não _precisará_ fazer as simulações por conta própria, uma vez que
 
 Por fim, vale citar que, em cada um dos arquivos de códigos para simulação e aplicação, haverá um pequeno trecho relativo à inicialização (com os relativos à instalação comentados) de bibliotecas, a fim de tornar viável executá-los em qualquer ordem que for preferível. 
 
+
+### OBS: para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar:
+
+
 Agradeço à FAPESP e a minha orientadora pelo projeto, e ao leitor pela atenção. 
 
 Elói Beijamin da Silva, discente na UFSCar.
