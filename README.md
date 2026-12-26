@@ -6,12 +6,24 @@ Neste repositório, são encontrados códigos para simulações e aplicações r
 
 O projeto foi desenvolvido em linguagem R. O arquivo _funcoes.R_ traz a estruturação de quaisquer funções construídas fora de um pacote que precisem ser utilizadas, e os demais arquivos de código trazem os códigos para o desenvolvimento de cada parte no estudo - em _simulacoes.R_, encontra-se o código usado para obter as NMI's médias das redes simuladas para medir performance e comparar entre modelos (frequentista e bayesiano); em _aplicacoes.R_, encontram-se as aplicações à rede UKFaculty, do pacote _igraph_, que traz relações de amizade entre docentes e técnicos administrativos em uma universidade no Reino Unido, em uma versão não direcionada e sem pesos.
 
+
+### OBS:
+Para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar:
+
+install.packages('remotes')
+remotes::install_version("mixer", version = "1.9")
+remotes::install_version("randnet", version = "0.5", repos = "https://cloud.r-project.org")
+
+Assim, tanto o pacote _mixer_ quanto a versão adequada do pacote _randnet_ serão instalados.
+
+Para a inicialização do R em versões mais antigas, pode-se instalar o R 3.6 diretamente do repositório do CRAN e abrir, no Windows, e, no caso do Linux, podem-se ser utilizados ferramentas como o _docker_ para a inicialização de versões paralelas.
+
+//
+
 O leitor não _precisará_ fazer as simulações por conta própria, uma vez que os resultados obtidos estão nos arquivos _vem-freq.zip_ e _vem-bayes.zip_, e podem ser baixados e descompactados para uso direto.
 
 Por fim, vale citar que, em cada um dos arquivos de códigos para simulação e aplicação, haverá um pequeno trecho relativo à inicialização (com os relativos à instalação comentados) de bibliotecas, a fim de tornar viável executá-los em qualquer ordem que for preferível. 
 
-
-### OBS: para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar:
 
 
 Agradeço à FAPESP e a minha orientadora pelo projeto, e ao leitor pela atenção. 
