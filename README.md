@@ -18,7 +18,7 @@ Assim, tanto o pacote _mixer_ quanto a versão adequada do pacote _randnet_ ser�
 
 Para a inicialização do R em versões mais antigas, pode-se instalar o R 3.6 diretamente do repositório do CRAN e abrir, no Windows, e, no caso do Linux, podem-se ser utilizados ferramentas como o _docker_ para a inicialização de versões paralelas.
 
-###
+<br>
 
 O leitor não _precisará_ fazer as simulações por conta própria, uma vez que os resultados obtidos estão nos arquivos _vem-freq.zip_ e _vem-bayes.zip_, e podem ser baixados e descompactados para uso direto.
 
