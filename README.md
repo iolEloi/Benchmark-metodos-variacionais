@@ -23,10 +23,6 @@ Para a inicialização do R em versões mais antigas, pode-se instalar o R 3.6 d
 
 O leitor não _precisará_ fazer as simulações por conta própria, uma vez que os resultados obtidos estão nos arquivos _vem-freq.zip_ e _vem-bayes.zip_, e podem ser baixados e descompactados para uso direto.
 
-Por fim, vale citar que, em cada um dos arquivos de códigos para simulação e aplicação, haverá um pequeno trecho relativo à inicialização (com os relativos à instalação comentados) de bibliotecas, a fim de tornar viável executá-los em qualquer ordem que for preferível. 
-
-
-
 Agradeço à FAPESP e à minha orientadora pelo projeto, bem como ao leitor, pela atenção. 
 
 Elói Beijamin da Silva, discente na UFSCar.
