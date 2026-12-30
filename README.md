@@ -9,11 +9,27 @@ O projeto foi desenvolvido em linguagem R. O arquivo _funcoes.R_ traz a estrutur
 <br>
 
 ### OBS:
-Para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar:
+Para as simulações e aplicações do caso bayesiano, é necessário o uso de um pacote "obsoleto"; sendo assim, é necessário inicializar o R na versão 3.6 ou em uma mais antiga, e, então, pode-se executar: <br>
 
-install.packages('remotes')
-remotes::install_version("mixer", version = "1.9")
-remotes::install_version("randnet", version = "0.5", repos = "https://cloud.r-project.org")
+options(repos = c(CRAN = "https://packagemanager.posit.co/cran/2020-04-01"))<br>
+
+install.packages(c(<br>
+  "remotes", "Rcpp", "RcppEigen", "RSpectra", "Matrix",<br>
+  "irlba", "poweRlaw", "pracma", "nnls", "entropy", "AUC", "data.table"<br>
+))<br>
+<br>
+remotes::install_version("mixer", version = "1.9", upgrade = "never")<br>
+<br>
+remotes::install_version(<br>
+  "randnet",<br>
+  version = "0.5",<br>
+  repos = "https://cloud.r-project.org",<br>
+  upgrade = "never"<br>
+)<br>
+<br>
+require("mixer")<br>
+library(randnet)<br>
+<br>
 
 Assim, tanto o pacote _mixer_ quanto a versão adequada do pacote _randnet_ serão instalados.
 
